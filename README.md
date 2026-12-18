@@ -74,9 +74,48 @@ Everything profiled for Clodo is published on APIs.io rather than in this reposi
 
 ### APIs (1)
 
-- Clodo API — Clodo provides AI‑driven people search, enrichment and outreach APIs.
+- [Clodo API](https://apis.io/apis/clodo/clodo-api/) — Clodo provides AI‑driven people search, enrichment and outreach APIs.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Clodo Webhooks](https://apis.io/asyncapis/clodo/clodo-webhooks/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clodo Context](https://apis.io/jsonld/clodo/clodo-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clodo API Rules](https://apis.io/rules/clodo/clodo-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clodo Authentication](https://apis.io/security/clodo/clodo-authentication/)
+- [Clodo Domain Security](https://apis.io/security/clodo/clodo-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Clodo Plans Pricing](https://apis.io/plans/clodo/clodo-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Clodo Rate Limits](https://apis.io/rate-limits/clodo/clodo-rate-limits/)
 
 ## Where to find this API
 
@@ -91,7 +130,57 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/clodo/](https://apis.io/providers/clodo/).
+**Kin Score 51.9** — developing · rubric 0.42.1 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 32.9 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 43.0 |
+
+**Agent readiness 25.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clodo/](https://apis.io/providers/clodo/).
 
 ## How this profile is made
 
